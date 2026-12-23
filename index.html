@@ -30,6 +30,14 @@
     h3 {font:600 1.08em/1.4 system-ui,sans-serif;margin:0 0 .25rem}
     small {font-size:.84rem;color:#476569;display:block;margin-bottom:.3rem}
     article p {font-size:.94em}
+    nav {display:flex;gap:.45rem 1.2rem;flex-wrap:wrap;font-size:.92rem;padding-bottom:1.25rem}
+    section {scroll-margin-top:1rem}
+    p + p {margin-top:.55rem}
+    ul {list-style:none;margin:0;padding:0}
+    li {padding:.65rem 0}
+    li + li {border-top:1px solid #d6deda}
+    li strong {display:block;color:#08695e;font-size:.9rem}
+    section > p + article {margin-top:1.2rem}
     @media(max-width:35rem){
       body {font-size:1rem}
       header {padding-top:1.7rem}
@@ -52,67 +60,97 @@
       <p>Master’s student in Finance<br><strong>Xiamen University</strong></p>
       <a href="mailto:36020251155186@stu.xmu.edu.cn">36020251155186@stu.xmu.edu.cn</a>
     </header>
+    <nav aria-label="On this page">
+      <a href="#awards">Awards</a><a href="#competitions">Competitions</a>
+      <a href="#experience">Experience</a><a href="#education">Education</a><a href="#community">Community</a>
+    </nav>
     <section>
-      <h2>About me</h2>
-      <p>I’m pursuing a master’s degree in finance at Xiamen University, with a focus on artificial intelligence. I’m interested in mixture-of-experts architectures and adaptive computation, particularly how models select which experts to use as market conditions change.</p>
-      <p style="margin-top:.8rem">In quantitative finance, I work on forecasting price movements from order books and evaluating how well models generalize across stocks. I also build and test AI agents that repair code.</p>
+      <h2>Research interests</h2>
+      <p>I study mixture-of-experts architectures and adaptive computation. In quantitative finance, I’m interested in how models choose which experts to use as market conditions change and how well they generalize across stocks. I also build and evaluate AI agents that repair code.</p>
     </section>
-    <section>
-      <h2>Selected projects</h2>
+    <section id="awards">
+      <h2>Awards and honors</h2>
+      <ul>
+        <li><strong>First Prize · November 2024</strong>National College Student Data Science and Statistical Modeling Competition</li>
+        <li><strong>First Prize · December 2023</strong>National College Student FinTech Modeling Competition</li>
+        <li><strong>Provincial First Prize · October 2023</strong>China Undergraduate Mathematical Contest in Modeling</li>
+        <li><strong>Finalist · Top 1% worldwide · February 2023</strong>Mathematical Contest in Modeling (MCM)</li>
+        <li><strong>Provincial Second Prize</strong>Chinese Mathematics Competitions for College Students</li>
+      </ul>
+    </section>
+    <section id="competitions">
+      <h2>Research and competitions</h2>
+      <p>I competed individually or led a team and served as a principal programmer.</p>
       <article>
-        <small>December 2026 · Silver medal</small>
-        <h3>Automated code repair with Gemma 4</h3>
-        <p>I built tools that let an agent locate relevant code, edit files and verify patches. I evaluated the agent on 129 public tasks. In a paired test on 18 tasks, adjusting the reasoning budget reduced average time per task by 16.9%.</p>
+        <h3>Google DeepMind · Gemma 4 autonomous code repair</h3>
+        <small>Silver medal · Rank range 44–291 of 7,142 worldwide (top 0.6–4%) · December 2026</small>
+        <p>Using Google ADK, I built tools that let an agent locate relevant code, edit source files and verify patches. I evaluated the agent on 129 public tasks. In a paired experiment on 18 tasks calibrated to L4 GPU speeds, tuning the reasoning budget cut average time per task by 16.9%.</p>
       </article>
       <article>
-        <small>October 2026 · 258th of 5,841</small>
         <h3>Wunder Fund Alfa Connectome</h3>
-        <p>I combined recurrent neural networks and a matrix memory model to predict price changes from order book data. My streaming implementation processed 39.4 million rows in 52 minutes on one CPU core.</p>
+        <small>258th of 5,841 worldwide · October 2026</small>
+        <p>I predicted price changes from 112 order book features across two instruments. I combined TCN-GRU, LSTM and matrix memory models using grouped attention, multi-teacher distillation and separate ensemble weights for each target. My streaming implementation processed about 39.4 million rows in 52 minutes on one CPU core.</p>
       </article>
       <article>
-        <small>May 2026 · 2nd on the private leaderboard</small>
-        <h3>Liangwen Cup statistical modeling and AI challenge</h3>
-        <p>I designed a validation procedure and combined tree-based models with a transformer to forecast stock price movements. I also identified a data leak on the public leaderboard and helped the organizers investigate it.</p>
+        <h3>Liangwen Cup · Statistical Modeling and AI Prediction Challenge</h3>
+        <small>2nd on the private leaderboard · May 2026</small>
+        <p>I used high-frequency stock order books to predict price direction over a fixed horizon and guide trade entries. I designed the local cross-validation procedure, proposed an HGBMT ensemble and combined it with TLOB. I handled feature engineering, training, model blending and submission strategy.</p>
+        <p>I independently discovered data leakage on the public leaderboard, reported it immediately and helped the organizers investigate potential leaks to protect the private leaderboard.</p>
+      </article>
+      <article>
+        <h3>Kaggle data science competitions</h3>
+        <small>2 gold, 1 silver and 1 bronze · Since 2024</small>
+        <p>I’ve built pipelines for large datasets in competitions involving tabular data, time series and AI agents. My public technical notebooks have received over 1,000 upvotes and copies combined.</p>
       </article>
     </section>
-    <section>
-      <h2>Quantitative research</h2>
+    <section id="experience">
+      <h2>Professional experience</h2>
       <article>
-        <small>October – December 2026 · Hangzhou</small>
         <h3>Suoyue · Quantitative Research Intern</h3>
-        <p>I used reinforcement learning to study when to enter and exit intraday futures positions.</p>
+        <small>Hangzhou · October – December 2026</small>
+        <p>I used reinforcement learning to optimize entry and exit timing for intraday futures trades. In simulated trading, average entry costs fell by about 1.23%.</p>
       </article>
       <article>
-        <small>June – September 2026 · Shenzhen</small>
         <h3>Rongtong Fund Management · Quantitative Research Intern</h3>
-        <p>I built a framework for training models and backtesting stock forecasts. I compared 17 models across three prediction targets and tested how expert routing responded to changes in market conditions.</p>
+        <small>Index and Quantitative Research Department · Shenzhen · June – September 2026</small>
+        <p>I built a modular deep learning framework for data processing, training and cross-sectional backtesting. In one month, I ran 51 controlled experiments comparing 17 models across three prediction targets.</p>
+        <p>I designed mixture-of-experts routing and tested three ways to supply market conditions to the model. FiLM gating, register tokens and broadcasting all improved results in both rising and falling months.</p>
+        <p>For CSI A500 stocks, I explored 19 approaches to domain adaptation, including EWC, LoRA, residual heads, index weighting and meta-reweighting. Adaptive weighting improved the model’s information coefficient by about 5%.</p>
+      </article>
+      <article>
+        <h3>Chibi Quantitative Technology · Strategy Developer</h3>
+        <small>Chengdu · March – June 2025</small>
+        <p>I reproduced and refined classic trading strategies, including the Turtle system, and implemented several popular TradingView indicators for a quantitative trading platform.</p>
+      </article>
+      <article>
+        <h3>Haizi Investment Management · Finance Intern</h3>
+        <small>July – November 2024</small>
+        <p>I supported industry research and data analysis, replicated findings from sell-side research reports and refined an idiosyncratic volatility factor.</p>
       </article>
     </section>
-    <section>
+    <section id="education">
       <h2>Education</h2>
       <article>
         <h3>Xiamen University</h3>
-        <p>Master’s in Finance, AI track · Expected June 2028</p>
+        <small>September 2025 – June 2028 (expected)</small>
+        <p>Master’s in Finance, artificial intelligence track. Admitted by recommendation.</p>
       </article>
       <article>
         <h3>Southwestern University of Finance and Economics</h3>
-        <p>Bachelor’s in Finance, bilingual program · June 2025</p>
+        <small>September 2021 – June 2025</small>
+        <p>Bachelor’s in Finance, bilingual experimental program.</p>
       </article>
     </section>
-    <section>
-      <h2>Selected honors</h2>
-      <article>
-        <h3>Kaggle competitions</h3>
-        <p>Two gold medals, one silver and one bronze.</p>
-      </article>
-      <article>
-        <h3>Mathematical Contest in Modeling</h3>
-        <p>Finalist, 2023</p>
-      </article>
-    </section>
-    <section>
+    <section id="community">
       <h2>Community</h2>
-      <p>As a department lead at WISERCLUB, Xiamen University’s student data science club, I organize reading groups on machine learning and quantitative finance. We reproduce results from research papers and publish notes on what we find.</p>
+      <article>
+        <h3>WISERCLUB · Department Lead</h3>
+        <small>Xiamen University · June 2026 – June 2027</small>
+        <p>WISERCLUB is a student-led data science club with more than 100 members across disciplines. It grew out of the WISE R Club, which dates back to 2013.</p>
+        <p>I organize quantitative finance and machine learning seminars, coordinate competition teams and lead post-competition reviews. Teams I helped organize have won awards.</p>
+        <p>I also manage our department’s social media account. I coordinated four rounds of paper and research report replication, from topic selection and team assignments to reviewing and publishing results. Topics included MASTER, the label horizon paradox and the smart money factor.</p>
+        <p>In our first 18 days on Xiaohongshu, we published 11 posts, including seven replication notes. They received 58,800 impressions, 9,216 views, 329 likes and 535 saves.</p>
+      </article>
     </section>
   </main>
 </body>
