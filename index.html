@@ -24,15 +24,17 @@
     a { color: #08695e; text-underline-offset: .22em; overflow-wrap: anywhere }
     a:hover { text-decoration-thickness: 2px }
     h2 { font-size: .81rem; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .8rem; color: #08695e }
-    ol { list-style: decimal-leading-zero; padding: 0; margin: 0 }
-    li { border-top: 1px solid #c5d1ce; padding: .85rem 0 .85rem 2.8rem; position: relative; list-style: none; counter-increment: item }
-    li::before { content: counter(item, decimal-leading-zero); position: absolute; left: 0; top: 1.15rem; font: .85rem monospace; color: #476569 }
-    @media (max-width: 35rem) {
-      body { font-size: 1rem }
-      header { padding-top: 1.7rem }
-      svg { width: 3.3rem; top: 5rem }
-      a { font-size: .94rem }
-      li { padding-left: 2.1rem }
+    section {border-top:1px solid #b6c9c5;padding:1.55rem 0}
+    section p {margin:0}
+    article + article {margin-top:1.35rem}
+    h3 {font:600 1.08em/1.4 system-ui,sans-serif;margin:0 0 .25rem}
+    small {font-size:.84rem;color:#476569;display:block;margin-bottom:.3rem}
+    article p {font-size:.94em}
+    @media(max-width:35rem){
+      body {font-size:1rem}
+      header {padding-top:1.7rem}
+      svg {width:3.3rem;top:5rem}
+      a {font-size:.94rem}
     }
   </style>
 </head>
@@ -51,12 +53,66 @@
       <a href="mailto:36020251155186@stu.xmu.edu.cn">36020251155186@stu.xmu.edu.cn</a>
     </header>
     <section>
-      <h2>Research interests</h2>
-      <ol>
-        <li>Mixture-of-experts architectures</li>
-        <li>Adaptive computation</li>
-        <li>Machine learning for quantitative finance</li>
-      </ol>
+      <h2>About me</h2>
+      <p>I’m pursuing a master’s degree in finance at Xiamen University, with a focus on artificial intelligence. I’m interested in mixture-of-experts architectures and adaptive computation, particularly how models select which experts to use as market conditions change.</p>
+      <p style="margin-top:.8rem">In quantitative finance, I work on forecasting price movements from order books and evaluating how well models generalize across stocks. I also build and test AI agents that repair code.</p>
+    </section>
+    <section>
+      <h2>Selected projects</h2>
+      <article>
+        <small>December 2026 · Silver medal</small>
+        <h3>Automated code repair with Gemma 4</h3>
+        <p>I built tools that let an agent locate relevant code, edit files and verify patches. I evaluated the agent on 129 public tasks. In a paired test on 18 tasks, adjusting the reasoning budget reduced average time per task by 16.9%.</p>
+      </article>
+      <article>
+        <small>October 2026 · 258th of 5,841</small>
+        <h3>Wunder Fund Alfa Connectome</h3>
+        <p>I combined recurrent neural networks and a matrix memory model to predict price changes from order book data. My streaming implementation processed 39.4 million rows in 52 minutes on one CPU core.</p>
+      </article>
+      <article>
+        <small>May 2026 · 2nd on the private leaderboard</small>
+        <h3>Liangwen Cup statistical modeling and AI challenge</h3>
+        <p>I designed a validation procedure and combined tree-based models with a transformer to forecast stock price movements. I also identified a data leak on the public leaderboard and helped the organizers investigate it.</p>
+      </article>
+    </section>
+    <section>
+      <h2>Quantitative research</h2>
+      <article>
+        <small>October – December 2026 · Hangzhou</small>
+        <h3>Suoyue · Quantitative Research Intern</h3>
+        <p>I used reinforcement learning to study when to enter and exit intraday futures positions.</p>
+      </article>
+      <article>
+        <small>June – September 2026 · Shenzhen</small>
+        <h3>Rongtong Fund Management · Quantitative Research Intern</h3>
+        <p>I built a framework for training models and backtesting stock forecasts. I compared 17 models across three prediction targets and tested how expert routing responded to changes in market conditions.</p>
+      </article>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <article>
+        <h3>Xiamen University</h3>
+        <p>Master’s in Finance, AI track · Expected June 2028</p>
+      </article>
+      <article>
+        <h3>Southwestern University of Finance and Economics</h3>
+        <p>Bachelor’s in Finance, bilingual program · June 2025</p>
+      </article>
+    </section>
+    <section>
+      <h2>Selected honors</h2>
+      <article>
+        <h3>Kaggle competitions</h3>
+        <p>Two gold medals, one silver and one bronze.</p>
+      </article>
+      <article>
+        <h3>Mathematical Contest in Modeling</h3>
+        <p>Finalist, 2023</p>
+      </article>
+    </section>
+    <section>
+      <h2>Community</h2>
+      <p>As a department lead at WISERCLUB, Xiamen University’s student data science club, I organize reading groups on machine learning and quantitative finance. We reproduce results from research papers and publish notes on what we find.</p>
     </section>
   </main>
 </body>
