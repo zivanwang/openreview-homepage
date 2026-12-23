@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zivan Wang (王梓蔚) | Xiamen University</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: #faf9f5;
+      color: #152e39;
+      font: 1.125rem/1.55 system-ui, sans-serif;
+      display: grid;
+      min-height: 100vh;
+      place-items: center;
+    }
+    main { width: min(88vw, 44rem); padding: clamp(2rem, 7vh, 5rem) 0 }
+    header { position: relative; border-top: 2px solid; padding: 2.6rem 0 2rem }
+    svg { position: absolute; top: 2rem; right: 0; color: #157265; width: 20% }
+    h1 { font: 500 clamp(2.6rem, 8vw, 4.75rem)/1.1 Georgia, serif; margin: 0 }
+    span { display: block; font: 500 1.4rem/2 system-ui, sans-serif; letter-spacing: .22em }
+    p { margin: 1.2rem 0 .4rem }
+    a { color: #08695e; text-underline-offset: .22em; overflow-wrap: anywhere }
+    a:hover { text-decoration-thickness: 2px }
+    h2 { font-size: .81rem; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .8rem; color: #08695e }
+    ol { list-style: decimal-leading-zero; padding: 0; margin: 0 }
+    li { border-top: 1px solid #c5d1ce; padding: .85rem 0 .85rem 2.8rem; position: relative; list-style: none; counter-increment: item }
+    li::before { content: counter(item, decimal-leading-zero); position: absolute; left: 0; top: 1.15rem; font: .85rem monospace; color: #476569 }
+    @media (max-width: 35rem) {
+      body { font-size: 1rem }
+      header { padding-top: 1.7rem }
+      svg { width: 3.3rem; top: 5rem }
+      a { font-size: .94rem }
+      li { padding-left: 2.1rem }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg aria-hidden="true" viewBox="0 0 140 100" fill="none" stroke="currentColor" stroke-width="1.4">
+        <defs>
+          <path id="wave" d="M2 55 C45 55 45 2 70 2 S95 55 138 55"/>
+        </defs>
+        <use href="#wave"/><use href="#wave" y="7"/><use href="#wave" y="14"/>
+        <use href="#wave" y="21"/><use href="#wave" y="28"/><use href="#wave" y="35"/>
+      </svg>
+      <h1>Zivan Wang <span lang="zh-Hans">王梓蔚</span></h1>
+      <p>Master’s student in Finance<br><strong>Xiamen University</strong></p>
+      <a href="mailto:36020251155186@stu.xmu.edu.cn">36020251155186@stu.xmu.edu.cn</a>
+    </header>
+    <section>
+      <h2>Research interests</h2>
+      <ol>
+        <li>Mixture-of-experts architectures</li>
+        <li>Adaptive computation</li>
+        <li>Machine learning for quantitative finance</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
